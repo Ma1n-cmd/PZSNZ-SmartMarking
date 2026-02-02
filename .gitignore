@@ -1,0 +1,6 @@
+[Bb]in/
+[Ob]j/
+*.user
+*.suo
+*.db
+.vs/
